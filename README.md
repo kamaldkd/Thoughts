@@ -10,8 +10,6 @@
   <tr>
     <td align="center"><img src="docs/screenshots/feed.jpg" alt="For You feed with a text post, likes and Ask Lotus button" width="220"><br><sub><b>For You feed</b><br>likes, comments, Ask Lotus</sub></td>
     <td align="center"><img src="docs/screenshots/profile.jpg" alt="User profile with thoughts, followers and following counts" width="220"><br><sub><b>Profile</b><br>stats, bio, posts</sub></td>
-  </tr>
-  <tr>
     <td align="center"><img src="docs/screenshots/lotus-welcome.jpg" alt="Lotus AI assistant welcome screen" width="220"><br><sub><b>Lotus</b><br>AI assistant</sub></td>
     <td align="center"><img src="docs/screenshots/lotus-chat.jpg" alt="Lotus chat with streaming reply, copy, regenerate and suggestions" width="220"><br><sub><b>Lotus chat</b><br>copy, regenerate, follow-ups</sub></td>
     <td></td>
