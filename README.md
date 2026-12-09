@@ -9,7 +9,6 @@
 <table>
   <tr>
     <td align="center"><img src="docs/screenshots/feed.jpg" alt="For You feed with a text post, likes and Ask Lotus button" width="220"><br><sub><b>For You feed</b><br>likes, comments, Ask Lotus</sub></td>
-    <td align="center"><img src="docs/screenshots/media-post.jpg" alt="Post with a multi-image carousel" width="220"><br><sub><b>Media posts</b><br>multi-image carousel</sub></td>
     <td align="center"><img src="docs/screenshots/profile.jpg" alt="User profile with thoughts, followers and following counts" width="220"><br><sub><b>Profile</b><br>stats, bio, posts</sub></td>
   </tr>
   <tr>
