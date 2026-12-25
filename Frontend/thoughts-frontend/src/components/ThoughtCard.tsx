@@ -118,7 +118,7 @@ export function MediaGallery({ items }: { items: MediaItem[] }) {
 
   return (
     <div
-      className="relative mt-3 overflow-hidden rounded-2xl border border-border/40 bg-black select-none"
+      className="relative mt-3 overflow-hidden border border-border/40 bg-black select-none"
       style={{
         background: "hsl(var(--muted))",
       }}
