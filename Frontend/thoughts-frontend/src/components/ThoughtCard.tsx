@@ -392,7 +392,7 @@ export function ThoughtCard({
   };
 
   return (
-    <article className="group/card overflow-hidden border border-border/60 shadow-sm transition-all duration-200 hover:border-border hover:shadow-md sm:mx-0 sm:my-4 sm:rounded-[28px] animate-fade-in">
+    <article className="group/card overflow-hidden shadow-sm transition-all duration-200 hover:border-border hover:shadow-md sm:mx-0 sm:my-4 sm:rounded-[28px] animate-fade-in">
       {/* Header row */}
       <div className="flex items-center gap-3 px-4 pt-4 sm:px-5 sm:pt-5">
         <Link
